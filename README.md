@@ -16,10 +16,10 @@ card.
 | **Status** | Planned. This README is the plan |
 | **Repository** | `penlumen/penlumen.lms` |
 
-Learn connects to [Penlumen School](../sms), like [Exams](../ams). People sign
+Learn connects to [Penlumen School](https://github.com/penlumen/penlumen.sms), like [Exams](https://github.com/penlumen/penlumen.ams). People sign
 in through the school portal, Learn copies the school's people, classes,
 subjects and terms from it, and assignment scores go to its report cards.
-[`sms/docs/integrations.md`](../sms/docs/integrations.md) is the contract.
+[`sms/docs/integrations.md`](https://github.com/penlumen/penlumen.sms/blob/master/docs/integrations.md) is the contract.
 It's already in Penlumen School's catalog as `lms` (**School Settings ›
 Integrations**).
 
@@ -99,7 +99,7 @@ Planned steps, once the app exists. You'll need Java 21 and Docker.
    ```
 
 2. **Run Penlumen School** (see
-   [`sms/README.md`](../sms/README.md#running-it-locally)) and connect Learn
+   [`sms/README.md`](https://github.com/penlumen/penlumen.sms#running-it-locally)) and connect Learn
    in its **School Settings › Integrations › Learn**, with
    `http://localhost:8081/login/oauth2/code/penlumen` as the redirect URI.
 
