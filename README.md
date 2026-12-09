@@ -16,7 +16,7 @@ card.
 | **Status** | Planned. This README is the plan |
 | **Repository** | `penlumen/penlumen.lms` |
 
-Learn connects to [Penlumen School](https://github.com/penlumen/penlumen.sms), like [Exams](https://github.com/penlumen/penlumen.ams). People sign
+Learn connects to [Penlumen School](https://github.com/penlumen/penlumen.sms), like [Exams](https://github.com/penlumen/penlumen.aes). People sign
 in through the school portal, Learn copies the school's people, classes,
 subjects and terms from it, and assignment scores go to its report cards.
 [`sms/docs/integrations.md`](https://github.com/penlumen/penlumen.sms/blob/master/docs/integrations.md) is the contract.
